@@ -21,3 +21,7 @@
 ## 4. Access and inheritance modifiers
 
 * Code has been written that incorporates the following topics: access modifiers, constructors, encapsulation, and inheritance.
+
+## 5. Exceptions
+
+* Proper error handling: division by zero, invalid code, overflow.
