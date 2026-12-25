@@ -25,3 +25,7 @@
 ## 5. Exceptions
 
 * Proper error handling: division by zero, invalid code, overflow.
+
+## 6. Method parameters, overloading
+
+* The `sum` method for two, three, and four numbers
