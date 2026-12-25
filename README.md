@@ -29,3 +29,7 @@
 ## 6. Method parameters, overloading
 
 * The `sum` method for two, three, and four numbers
+
+## 7. Abstract classes and interfaces
+
+* Adding abstract classes and interfaces to a transport project
