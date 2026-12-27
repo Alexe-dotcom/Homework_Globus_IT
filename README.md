@@ -41,3 +41,8 @@
 ## 9. Collections
 
 * Creating a collection and a method that removes all occurrences of a given element
+
+## 10. Iterator
+
+* Creating an iterator — removing even numbers
+* Obtaining a flat List<String> with no duplicates, sorted by length
