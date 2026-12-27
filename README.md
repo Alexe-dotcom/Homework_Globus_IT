@@ -37,3 +37,7 @@
 ## 8. Enums and generics 
 
 * Adding the use of enums and generics to the transport project
+
+## 9. Collections
+
+* Creating a collection and a method that removes all occurrences of a given element
